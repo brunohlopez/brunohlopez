@@ -1,17 +1,29 @@
 ### Hi, I'm Bruno
 
-I work on geospatial data science and machine learning, mostly with satellite and airborne imagery. I studied Earth Science and taught myself the data science and ML side. I've used it on hyperspectral satellite pipelines at Orbital Sidekick, solar performance models at Tesla, regulatory data and LLM pipelines at PG&E, and land and budget tooling for clean-energy development at Intersect Power.
+I'm a data scientist. I like taking messy data from almost anywhere and finding what's actually going on in it. I studied Earth Science and taught myself the data science and ML side, so a lot of my work ended up being geospatial: satellite and airborne imagery, land, oceans, climate. I don't stop there, though.
+
+**Where I've worked**
+
+- **Energy:** solar performance models at Tesla, SQL infrastructure, LLM pipelines and CPUC/CAISO regulatory reporting at PG&E, and land and budget tooling for clean-energy and data-center development at Intersect Power
+- **Remote sensing:** hyperspectral satellite imagery and ML pipelines at Orbital Sidekick
+- **Research:** causal forests for agricultural policy at Stanford, ocean temperature extremes and phytoplankton blooms at UC Santa Cruz and MBARI
 
 **Things I've built**
 
+*Satellites and maps*
 - **[Sentinel Flyover](https://github.com/brunohlopez/sentinel-flyover)**: a nonstop flyover of live Sentinel-2 imagery that runs entirely in the browser. [Try it →](https://brunohlopez.github.io/sentinel-flyover/)
-- **[AVIRIS-NG Hyperspectral](https://github.com/brunohlopez/aviris-hyperspectral)**: explore ~422-band airborne spectra and map burn scars from NASA/JPL flight lines
-- **[Land Cover Time Series](https://github.com/brunohlopez/landcover-timeseries)**: draw an area and watch its Dynamic World land cover change over time
-- **[Manga Face Detection](https://github.com/brunohlopez/manga-face-detection)**: Mask R-CNN fine-tuned on manga pages I labeled myself
+- **[AVIRIS-NG Hyperspectral](https://github.com/brunohlopez/aviris-hyperspectral)**: explore ~422-band airborne spectra and map burn scars
+- **[Land Cover Time Series](https://github.com/brunohlopez/landcover-timeseries)**: draw an area and watch its land cover change over time
+
+*Just for fun*
+- **[Manga Face Detection](https://github.com/brunohlopez/manga-face-detection)**: Mask R-CNN fine-tuned on manga pages I labeled myself. Next up, a model that finds and counts characters across whole chapters without labels.
+
+*Research*
 - **[SST Extremes](https://github.com/brunohlopez/extremes_analysis)**: GEV models of 36 years of global ocean temperature extremes (AGU poster)
+- Co-author on papers about cover crops (*Global Change Biology*) and conservation tillage (*Environmental Research Letters*)
 
-**Research:** co-author on papers about cover crops and crop yields (causal forests, *Global Change Biology*) and conservation tillage and maize yields (*Environmental Research Letters*).
+More energy projects are on the way.
 
-**Tools I reach for:** Python, PyTorch, SQL, R, Google Earth Engine, GDAL/rasterio, Streamlit, JavaScript/OpenLayers
+**Tools I reach for:** Python, SQL, PyTorch, R, Google Earth Engine, GDAL/rasterio, Streamlit, JavaScript
 
-Based in the East Bay, CA · [brunohlopez.github.io](https://brunohlopez.github.io)
+East Bay, CA · [brunohlopez.github.io](https://brunohlopez.github.io)
