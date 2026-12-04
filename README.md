@@ -14,7 +14,6 @@ I'm a data scientist. I like taking messy data from almost anywhere and finding 
 - **[Sentinel Flyover](https://github.com/brunohlopez/sentinel-flyover)**: a nonstop flyover of live Sentinel-2 imagery that runs entirely in the browser. [Try it →](https://brunohlopez.github.io/sentinel-flyover/)
 - **[Sentinel Drop](https://github.com/brunohlopez/sentinel-drop)**: drop anywhere on Earth and take Sentinel-2 imagery apart band by band, with a spectral probe, pass-by-pass GIFs and a guessing game. [Try it →](https://brunohlopez.github.io/sentinel-drop/)
 - **[AVIRIS-NG Hyperspectral](https://github.com/brunohlopez/aviris-hyperspectral)**: explore ~422-band airborne spectra and map burn scars
-- **[Land Cover Time Series](https://github.com/brunohlopez/landcover-timeseries)**: draw an area and watch its land cover change over time
 
 *Just for fun*
 - **[Manga Face Detection](https://github.com/brunohlopez/manga-face-detection)**: Mask R-CNN fine-tuned on manga pages I labeled myself. Next up, a model that finds and counts characters across whole chapters without labels.
