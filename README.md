@@ -13,6 +13,7 @@ I'm a data scientist. I like taking messy data from almost anywhere and finding 
 *Satellites and maps*
 - **[Sentinel Flyover](https://github.com/brunohlopez/sentinel-flyover)**: a nonstop flyover of live Sentinel-2 imagery that runs entirely in the browser. [Try it →](https://brunohlopez.github.io/sentinel-flyover/)
 - **[Sentinel Drop](https://github.com/brunohlopez/sentinel-drop)**: drop anywhere on Earth and take Sentinel-2 imagery apart band by band, with a spectral probe, pass-by-pass GIFs and a guessing game. [Try it →](https://brunohlopez.github.io/sentinel-drop/)
+- **[Hyperspectral Crops](https://github.com/brunohlopez/hyperspectral-crops)**: California's crop map cut out of NASA AVIRIS-NG flight lines (425 bands per pixel) and a 1D-CNN that names the crop on 86% of fields it never trained on, plus AVIRIS Flyover, six films and a methane check
 - **[AVIRIS-NG Hyperspectral](https://github.com/brunohlopez/aviris-hyperspectral)**: explore ~422-band airborne spectra and map burn scars
 
 *Just for fun*
